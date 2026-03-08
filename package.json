@@ -1,0 +1,25 @@
+{
+  "name": "spearhead-engineering-solution",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Industrial automation website with Vue 3 and advanced Three.js 3D visuals",
+  "author": "Spearhead Engineering Solution",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "aos": "^2.3.4",
+    "three": "^0.158.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "vite": "^7.3.1"
+  }
+}

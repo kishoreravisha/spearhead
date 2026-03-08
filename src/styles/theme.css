@@ -1,0 +1,391 @@
+/* =========================================================
+   THEME & VISUAL IDENTITY
+   Spearhead Engineering Solution
+   Industrial Corporate Light Theme
+   ========================================================= */
+
+
+/* =========================================================
+   COLOR SYSTEM
+   ========================================================= */
+
+:root {
+
+  /* -------------------------------------------------------
+     BACKGROUNDS
+  ------------------------------------------------------- */
+
+  --color-bg: #f5f7fb;
+  --color-bg-alt: #eef2f7;
+
+  --color-surface: #ffffff;
+
+  /* -------------------------------------------------------
+     TEXT
+  ------------------------------------------------------- */
+
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+
+  /* -------------------------------------------------------
+     PRIMARY ENGINEERING BLUE
+  ------------------------------------------------------- */
+
+  --color-primary: #0ea5e9;
+  --color-primary-dark: #0284c7;
+
+  --color-primary-soft: rgba(14,165,233,0.12);
+
+  /* -------------------------------------------------------
+     BORDERS
+  ------------------------------------------------------- */
+
+  --color-border: #e5e7eb;
+
+  /* -------------------------------------------------------
+     SHADOWS
+  ------------------------------------------------------- */
+
+  --shadow-soft: 0 10px 25px rgba(0,0,0,0.06);
+  --shadow-medium: 0 18px 40px rgba(0,0,0,0.08);
+  --shadow-strong: 0 30px 60px rgba(0,0,0,0.12);
+
+  /* -------------------------------------------------------
+     MOTION
+  ------------------------------------------------------- */
+
+  --motion-fast: .25s;
+
+}
+
+
+/* =========================================================
+   PAGE BACKGROUND
+   ========================================================= */
+
+body {
+
+  background:
+
+    radial-gradient(
+      900px 400px at 10% 0%,
+      rgba(14,165,233,0.07),
+      transparent
+    ),
+
+    radial-gradient(
+      700px 300px at 90% 100%,
+      rgba(14,165,233,0.05),
+      transparent
+    ),
+
+    linear-gradient(
+      180deg,
+      #f8fafc,
+      #eef2f7
+    );
+
+  color: var(--color-text);
+
+}
+
+
+/* =========================================================
+   SURFACES
+   ========================================================= */
+
+.surface {
+
+  background:
+
+    linear-gradient(
+      180deg,
+      #ffffff,
+      #f9fafb
+    );
+
+  border: 1px solid var(--color-border);
+
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-soft);
+
+  transition: all .25s ease;
+
+}
+
+.surface:hover {
+
+  transform: translateY(-6px);
+
+  box-shadow: var(--shadow-medium);
+
+}
+
+
+/* =========================================================
+   GLASS SURFACE
+   ========================================================= */
+
+.surface-glass {
+
+  background: rgba(255,255,255,0.75);
+
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(0,0,0,0.05);
+
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-soft);
+
+}
+
+
+/* =========================================================
+   TEXT HIGHLIGHTS
+   ========================================================= */
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+
+/* =========================================================
+   BUTTON SYSTEM
+   ========================================================= */
+
+.btn {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 14px 32px;
+
+  font-weight: 500;
+
+  border-radius: 10px;
+
+  border: 1px solid transparent;
+
+  cursor: pointer;
+
+  transition:
+    transform var(--motion-fast),
+    background var(--motion-fast),
+    box-shadow var(--motion-fast);
+
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.btn-primary {
+
+  background:
+
+    linear-gradient(
+      135deg,
+      var(--color-primary),
+      var(--color-primary-dark)
+    );
+
+  color: white;
+
+  box-shadow:
+
+    0 10px 25px rgba(14,165,233,0.30);
+
+}
+
+.btn-primary:hover {
+
+  transform: translateY(-2px);
+
+  box-shadow:
+
+    0 18px 40px rgba(14,165,233,0.35);
+
+}
+
+
+/* =========================================================
+   OUTLINE BUTTON
+   ========================================================= */
+
+.btn-outline {
+
+  background: white;
+
+  border: 1px solid var(--color-border);
+
+  color: var(--color-text);
+
+}
+
+.btn-outline:hover {
+
+  border-color: var(--color-primary);
+
+  color: var(--color-primary);
+
+  transform: translateY(-2px);
+
+  box-shadow: var(--shadow-soft);
+
+}
+
+
+/* =========================================================
+   BADGES
+   ========================================================= */
+
+.badge {
+
+  display: inline-block;
+
+  padding: 6px 12px;
+
+  font-size: 0.72rem;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+
+  border-radius: 999px;
+
+  background: var(--color-primary-soft);
+
+  color: var(--color-primary);
+
+}
+
+
+/* =========================================================
+   LINKS
+   ========================================================= */
+
+.link {
+
+  position: relative;
+
+  color: var(--color-text);
+
+  transition: color .2s;
+
+}
+
+.link:hover {
+  color: var(--color-primary);
+}
+
+.link::after {
+
+  content: '';
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: -3px;
+
+  width: 0;
+
+  height: 2px;
+
+  background: var(--color-primary);
+
+  transition: width .25s ease;
+
+}
+
+.link:hover::after {
+  width: 100%;
+}
+
+
+/* =========================================================
+   DIVIDERS
+   ========================================================= */
+
+.divider {
+
+  height: 1px;
+
+  background: linear-gradient(
+      to right,
+      transparent,
+      var(--color-border),
+      transparent
+  );
+
+  margin-block: var(--space-lg);
+
+}
+
+
+/* =========================================================
+   METRIC CARDS
+   ========================================================= */
+
+.metric {
+  text-align: center;
+}
+
+.metric-value {
+
+  font-size: 2.3rem;
+
+  font-weight: 600;
+
+  color: var(--color-primary);
+
+}
+
+.metric-label {
+
+  font-size: 0.85rem;
+
+  color: var(--color-text-muted);
+
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer {
+
+  background:
+
+    linear-gradient(
+      180deg,
+      #eef2f7,
+      #e5e9f0
+    );
+
+  color: var(--color-text-muted);
+
+  border-top: 1px solid var(--color-border);
+
+}
+
+.footer a {
+  color: var(--color-text-muted);
+}
+
+.footer a:hover {
+  color: var(--color-primary);
+}
